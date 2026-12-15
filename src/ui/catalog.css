@@ -1,0 +1,437 @@
+
+/* ===============================
+   PRODUCT PAGE
+================================ */
+
+.pr {
+  font-family: Arial, sans-serif;
+  color: #222;
+  padding-top: 35px;
+  padding-bottom: 50px;
+}
+
+/* ===============================
+   SIDEBAR
+================================ */
+
+.pr-heading {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+
+.pr-cats li {
+  margin-bottom: 13px;
+}
+
+.pr-cats a {
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.pr-cats a:hover {
+  color: #75baf5;
+  padding-left: 5px;
+}
+
+/* ===============================
+   SIZE FILTER
+================================ */
+
+.pr-chip {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 9px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pr-chip:hover,
+.pr-chip.on {
+  background: #75baf5;
+  color: white;
+  border-color: #75baf5;
+}
+
+/* ===============================
+   COLOR FILTER
+================================ */
+
+.pr-swatch {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pr-swatch:hover,
+.pr-swatch.on {
+  outline: 2px solid #75baf5;
+  outline-offset: 3px;
+}
+
+/* ===============================
+   SIDEBAR BANNER
+================================ */
+
+.pr-banner {
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+}
+
+.pr-banner img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.pr-banner:hover img {
+  transform: scale(1.05);
+}
+
+.pr-banner span {
+  position: absolute;
+  left: 15px;
+  bottom: 20px;
+  font-size: 19px;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 10px;
+}
+
+/* ===============================
+   MINI PRODUCTS
+================================ */
+
+.pr-mini {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.pr-mini img {
+  width: 75px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.pr-mini-name {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.pr-mini-price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #75baf5;
+}
+
+.pr-mini-price del {
+  color: #999;
+  margin-left: 5px;
+}
+
+/* ===============================
+   MAIN TITLE
+================================ */
+
+.pr-title {
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+/* ===============================
+   TOOLBAR
+================================ */
+
+.pr-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #eee;
+  margin-bottom: 25px;
+}
+
+.pr-view-btn {
+  width: 36px;
+  height: 36px;
+  background: white;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pr-view-btn:hover,
+.pr-view-btn.on {
+  background: #75baf5;
+  color: white;
+  border-color: #75baf5;
+}
+
+.pr-small {
+  font-size: 13px;
+}
+
+.pr-select {
+  border-radius: 0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ===============================
+   PRODUCT CARD
+================================ */
+
+.pr-card {
+  height: 100%;
+  text-decoration: none;
+  color: #222;
+  border: 1px solid #eee;
+  background: white;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.pr-card:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+  transform: translateY(-4px);
+}
+
+.pr-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  background: #f7f7f7;
+}
+
+.pr-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.pr-card:hover .pr-img img {
+  transform: scale(1.06);
+}
+
+/* ===============================
+   PRODUCT INFORMATION
+================================ */
+
+.pr-info {
+  padding: 15px;
+}
+
+.pr-name {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  min-height: 42px;
+  margin-bottom: 10px;
+}
+
+.pr-price {
+  font-size: 17px;
+  font-weight: 700;
+  color: #75baf5;
+}
+
+.pr-price del {
+  font-size: 13px;
+  color: #999;
+  font-weight: 400;
+}
+
+/* ===============================
+   PRODUCT FOOTER
+================================ */
+
+.pr-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.pr-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pr-actions button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pr-actions button:hover,
+.pr-actions button.liked {
+  background: #75baf5;
+  color: white;
+  border-color: #75baf5;
+}
+
+.pr-unavail {
+  color: #dc3545;
+  font-size: 12px;
+}
+
+/* ===============================
+   LIST VIEW
+================================ */
+
+.pr-card-list {
+  display: flex !important;
+  align-items: center;
+}
+
+.pr-card-list .pr-img {
+  width: 250px;
+  min-width: 250px;
+  height: 200px;
+}
+
+.pr-card-list .pr-info {
+  flex: 1;
+}
+
+/* ===============================
+   PAGINATION
+================================ */
+
+.pr-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+}
+
+.pr-pager button {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 8px 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pr-pager button:hover:not(:disabled) {
+  background: #75baf5;
+  color: white;
+  border-color: #75baf5;
+}
+
+.pr-pager button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   QUICK VIEW MODAL
+================================ */
+
+.pr-modal {
+  border-radius: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.pr-modal > img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: #f7f7f7;
+}
+
+.pr-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.pr-view {
+  display: inline-block;
+  background: #75baf5;
+  color: white;
+  padding: 8px 18px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.pr-view:hover {
+  background: #333;
+  color: white;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 991px) {
+  .pr-img {
+    height: 220px;
+  }
+
+  .pr-toolbar {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .pr-title {
+    font-size: 21px;
+  }
+
+  .pr-toolbar {
+    flex-direction: column;
+  }
+
+  .pr-card-list {
+    flex-direction: column;
+  }
+
+  .pr-card-list .pr-img {
+    width: 100%;
+    height: 230px;
+  }
+
+  .pr-pager {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
